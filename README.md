@@ -164,4 +164,4 @@ src/
 
 ## License
 
-Choose an open-source license before publishing (e.g., MIT, Apache-2.0). Add a `LICENSE` file at the repository root.
+This project is licensed under the MIT License. See the [LICENSE](./LICENSE) file for details.
