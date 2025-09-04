@@ -1,0 +1,295 @@
+{
+  "id": 403455367,
+  "iid": 5428,
+  "project_id": 25909878,
+  "title": "KXI-65446 - Unify list table css with most up to date figma designs",
+  "description": "# Task ([_KXI-65446_](https://kxl.atlassian.net/browse/KXI-65446))\n\n## What is the requirement of the change?\nUnify the list tables look and feel.\n\n## What does this MR introduce?\n- Updates to css around the table header colors\n- list page headers are no longer all uppercase, just first letter\n- integration tests for filtering when no rows shown\n\n## Code\n\n- [x] Have you followed the [Contribution Guidelines](CONTRIBUTING.md)?\n\n## Testing\n\n- [x] Has an automated deployment been successful?\n\n- [ ] Has the automated testing framework been run and all tests pass?\n\n- [x] Have unit and/or integration tests been created or existing ones updated to test this new change?\n\n## Documentation\n\n~~- [ ] Has documentation been added?~~",
+  "state": "opened",
+  "created_at": "2025-07-30T13:17:37.340Z",
+  "updated_at": "2025-08-07T11:08:20.579Z",
+  "merge_status": "cannot_be_merged",
+  "approved": false,
+  "approvals_required": 10,
+  "approvals_left": 1,
+  "require_password_to_approve": false,
+  "approved_by": [
+    {
+      "user": {
+        "id": 19550526,
+        "username": "btapai",
+        "public_email": "",
+        "name": "Balázs Tápai",
+        "state": "active",
+        "locked": false,
+        "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/19550526/avatar.png",
+        "web_url": "https://gitlab.com/btapai"
+      }
+    },
+    {
+      "user": {
+        "id": 20228337,
+        "username": "snandagudi",
+        "public_email": null,
+        "name": "Srinidhi Nandagudi Narasimhamurthy",
+        "state": "active",
+        "locked": false,
+        "avatar_url": "https://secure.gravatar.com/avatar/598362db49b696bcc93789a02ea7307c630601c6ef86624f0403b105a4369d8e?s=80\u0026d=identicon",
+        "web_url": "https://gitlab.com/snandagudi"
+      }
+    },
+    {
+      "user": {
+        "id": 18498957,
+        "username": "benjaminsherry",
+        "public_email": "",
+        "name": "Benjamin Sherry",
+        "state": "active",
+        "locked": false,
+        "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/18498957/avatar.png",
+        "web_url": "https://gitlab.com/benjaminsherry"
+      }
+    },
+    {
+      "user": {
+        "id": 26131105,
+        "username": "sszabokx",
+        "public_email": "",
+        "name": "Simon Szabó",
+        "state": "active",
+        "locked": false,
+        "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/26131105/avatar.png",
+        "web_url": "https://gitlab.com/sszabokx"
+      }
+    }
+  ],
+  "suggested_approvers": [
+    {
+      "id": 6543133,
+      "username": "khennessy",
+      "public_email": "",
+      "name": "Kieran Hennessy",
+      "state": "active",
+      "locked": false,
+      "avatar_url": "https://secure.gravatar.com/avatar/2e9dc9947b60401053410300e7bb155b8174ccd0fb8eada2cf9b7f7689f54358?s=80\u0026d=identicon",
+      "web_url": "https://gitlab.com/khennessy"
+    },
+    {
+      "id": 11249984,
+      "username": "philipcarneiro",
+      "public_email": "",
+      "name": "Philip Carneiro",
+      "state": "active",
+      "locked": false,
+      "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/11249984/avatar.png",
+      "web_url": "https://gitlab.com/philipcarneiro"
+    },
+    {
+      "id": 9572916,
+      "username": "wendylim",
+      "public_email": "",
+      "name": "Wendy Lim",
+      "state": "active",
+      "locked": false,
+      "avatar_url": "https://secure.gravatar.com/avatar/18503dec60e7c13d305ef9c155bc9fe1c9dc6a8f096bc305bb0ee6a0ae4cd714?s=80\u0026d=identicon",
+      "web_url": "https://gitlab.com/wendylim"
+    },
+    {
+      "id": 6424822,
+      "username": "nfarrell",
+      "public_email": "",
+      "name": "Niall Farrell",
+      "state": "active",
+      "locked": false,
+      "avatar_url": "https://secure.gravatar.com/avatar/0e98bb681454c6f794d73e1cd044872b204fb42cd4bc7589dba9881fd4b7ecb9?s=80\u0026d=identicon",
+      "web_url": "https://gitlab.com/nfarrell"
+    },
+    {
+      "id": 6543231,
+      "username": "ahackett",
+      "public_email": "",
+      "name": "Amy Hackett",
+      "state": "active",
+      "locked": false,
+      "avatar_url": "https://secure.gravatar.com/avatar/407f75beeb73115da8e98452fdc6446fc70be52f0f519324e30f100237ea5709?s=80\u0026d=identicon",
+      "web_url": "https://gitlab.com/ahackett"
+    },
+    {
+      "id": 6543233,
+      "username": "vzlobin1",
+      "public_email": "",
+      "name": "Vyacheslav Zlobin",
+      "state": "active",
+      "locked": false,
+      "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/6543233/avatar.png",
+      "web_url": "https://gitlab.com/vzlobin1"
+    },
+    {
+      "id": 6543369,
+      "username": "ikovacik",
+      "public_email": "",
+      "name": "Ivan Kovacik",
+      "state": "active",
+      "locked": false,
+      "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/6543369/avatar.png",
+      "web_url": "https://gitlab.com/ikovacik"
+    },
+    {
+      "id": 6545614,
+      "username": "tkrzepczak",
+      "public_email": "",
+      "name": "Tomasz Krzepczak",
+      "state": "active",
+      "locked": false,
+      "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/6545614/avatar.png",
+      "web_url": "https://gitlab.com/tkrzepczak"
+    },
+    {
+      "id": 19888878,
+      "username": "ajinkya_kx",
+      "public_email": null,
+      "name": "Ajinkya Chanshetty",
+      "state": "active",
+      "locked": false,
+      "avatar_url": "https://secure.gravatar.com/avatar/955e190628ddb48202bc0ad77ed6c7b0975f61aab78bd865811d70d228e36dcb?s=80\u0026d=identicon",
+      "web_url": "https://gitlab.com/ajinkya_kx"
+    },
+    {
+      "id": 24679168,
+      "username": "mathare1",
+      "public_email": null,
+      "name": "Mat Hare",
+      "state": "active",
+      "locked": false,
+      "avatar_url": "https://secure.gravatar.com/avatar/d694e18af31b59d2f0b3bde4409761f834fa2f52aa2dc68de820502e79848252?s=80\u0026d=identicon",
+      "web_url": "https://gitlab.com/mathare1"
+    },
+    {
+      "id": 12917400,
+      "username": "djethwa",
+      "public_email": null,
+      "name": "Dylan Jethwa",
+      "state": "active",
+      "locked": false,
+      "avatar_url": "https://secure.gravatar.com/avatar/1dce5c65e194275b0ff3b866b298b296a0cdb879bdec2f4786d8c9e038bd4159?s=80\u0026d=identicon",
+      "web_url": "https://gitlab.com/djethwa"
+    },
+    {
+      "id": 10228210,
+      "username": "PeterShort",
+      "public_email": null,
+      "name": "Peter Short",
+      "state": "active",
+      "locked": false,
+      "avatar_url": "https://secure.gravatar.com/avatar/db2bfd20f0884aa5183caed49616121672ffada75a0ce6ec42603fa0d83dbe77?s=80\u0026d=identicon",
+      "web_url": "https://gitlab.com/PeterShort"
+    },
+    {
+      "id": 13733137,
+      "username": "vmaliekal",
+      "public_email": "",
+      "name": "Varghese Maliekal",
+      "state": "active",
+      "locked": false,
+      "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/13733137/avatar.png",
+      "web_url": "https://gitlab.com/vmaliekal"
+    },
+    {
+      "id": 12491722,
+      "username": "pdugue",
+      "public_email": "",
+      "name": "Pierre Dugue",
+      "state": "active",
+      "locked": false,
+      "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/12491722/avatar.png",
+      "web_url": "https://gitlab.com/pdugue"
+    },
+    {
+      "id": 10410403,
+      "username": "shkum",
+      "public_email": "",
+      "name": "Shivansh Kumar",
+      "state": "active",
+      "locked": false,
+      "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/10410403/avatar.png",
+      "web_url": "https://gitlab.com/shkum"
+    },
+    {
+      "id": 15023019,
+      "username": "cdinsmore",
+      "public_email": null,
+      "name": "Catherine Dinsmore",
+      "state": "active",
+      "locked": false,
+      "avatar_url": "https://secure.gravatar.com/avatar/d729651e139e430bf5efaf1d1ae8048d972d20ea13c9bacaa0e8b6d7b4dc2d2d?s=80\u0026d=identicon",
+      "web_url": "https://gitlab.com/cdinsmore"
+    },
+    {
+      "id": 6740926,
+      "username": "smcallister",
+      "public_email": "",
+      "name": "Sean McAllister",
+      "state": "active",
+      "locked": false,
+      "avatar_url": "https://secure.gravatar.com/avatar/5ead72c6fea6f8267cc8f06cae2ae11df51fadb7220e5e718981b7edf9e57e63?s=80\u0026d=identicon",
+      "web_url": "https://gitlab.com/smcallister"
+    },
+    {
+      "id": 2800324,
+      "username": "sdempseykx",
+      "public_email": "",
+      "name": "Stephen Dempsey",
+      "state": "active",
+      "locked": false,
+      "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/2800324/avatar.png",
+      "web_url": "https://gitlab.com/sdempseykx"
+    },
+    {
+      "id": 11106496,
+      "username": "pmurphy5",
+      "public_email": null,
+      "name": "Padraig murphy",
+      "state": "active",
+      "locked": false,
+      "avatar_url": "https://secure.gravatar.com/avatar/0c5420a114c485d0e0d1d5b13a5a169424fb2b14b01bae365c5cfd397cdf4dd7?s=80\u0026d=identicon",
+      "web_url": "https://gitlab.com/pmurphy5"
+    },
+    {
+      "id": 6453619,
+      "username": "bjeffery",
+      "public_email": "",
+      "name": "Benjamin Jeffery",
+      "state": "active",
+      "locked": false,
+      "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/6453619/avatar.png",
+      "web_url": "https://gitlab.com/bjeffery"
+    },
+    {
+      "id": 5864754,
+      "username": "gmcmullan",
+      "public_email": "",
+      "name": "Gavin McMullan",
+      "state": "active",
+      "locked": false,
+      "avatar_url": "https://gitlab.com/uploads/-/system/user/avatar/5864754/avatar.png",
+      "web_url": "https://gitlab.com/gmcmullan"
+    }
+  ],
+  "approvers": [],
+  "approver_groups": [],
+  "user_has_approved": false,
+  "user_can_approve": false,
+  "approval_rules_left": [
+    {
+      "id": 269534589,
+      "name": "/libs/insights-ui/feature/pipeline/",
+      "rule_type": "code_owner"
+    }
+  ],
+  "has_approval_rules": true,
+  "merge_request_approvers_available": true,
+  "multiple_approval_rules_available": true,
+  "invalid_approvers_rules": []
+}
+
+
+
