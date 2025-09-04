@@ -1,6 +1,11 @@
 # GitLab → Slack Merge Request Bot
+<img width="1024" height="1024" alt="chatgpt_image_aug_8__2025__09_38_00_am__1_" src="https://github.com/user-attachments/assets/3b8f0f16-7a62-4092-87a4-bc7f4fc548f9" />
 
-Post and update GitLab Merge Request activity in a Slack channel. This small Node/TypeScript service listens to GitLab webhooks and posts a rich Slack message for new MRs, updates the message as approvals change, and deletes the message when the MR is merged or closed.
+- Automating nitpicks, one MR at a time.
+
+- MR.BOT lurks in your Slack, gleefully announcing every new merge request so no one can claim they “didn’t see it.” It lives to stir code reviews, spark debates over variable names, and remind you that your “quick change” now has 47 comments.
+
+- Post and update GitLab Merge Request activity in a Slack channel. This small Node/TypeScript service listens to GitLab webhooks and posts a rich Slack message for new MRs, updates the message as approvals change, and deletes the message when the MR is merged or closed.
 
 ## Features
 
